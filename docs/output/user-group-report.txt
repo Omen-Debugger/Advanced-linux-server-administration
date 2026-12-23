@@ -1,0 +1,17 @@
+================================
+ LINUX USER & GROUP INFORMATION
+================================
+
+Current User:
+vedant
+
+User ID and Group Information:
+uid=1000(vedant) gid=1000(vedant) groups=1000(vedant),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users),101(lxd)
+
+Developers Group Information:
+developers:x:1003:alice,devuser01
+
+User Account Information:
+devuser01:x:1004:1004:Vedant,,,:/home/devuser01:/bin/bash
+
+Script execution completed.

@@ -39,6 +39,27 @@ advanced-linux-server-administration/
 6. Automated Backup Management
 7. Cron Job Scheduling
 
+## Module 1: Linux User and Group Management
+
+### Practical Tasks Completed
+
+- Inspected Linux user and group information.
+- Created and inspected Linux user accounts.
+- Verified existing Linux groups.
+- Added a user to a supplementary group.
+- Verified group membership using `id` and `getent`.
+- Created a Bash script to display user and group information.
+- Generated an execution report.
+
+### Project Files
+
+- Script: `scripts/user-group-info.sh`
+- Report: `docs/output/user-group-report.txt`
+
+### Commands Practised
+
+`whoami`, `id`, `groups`, `groupadd`, `adduser`, `usermod`, `getent`, `chmod`, `tee`.
+
 ## Project Status
 
 In Progress
