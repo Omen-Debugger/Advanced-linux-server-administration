@@ -1,0 +1,32 @@
+======================================
+       PROCESS MONITORING REPORT
+======================================
+
+SERVER UPTIME:
+ 13:55:46 up  1:59,  2 users,  load average: 0.28, 0.23, 0.22
+
+MEMORY USAGE:
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       1.5Gi       377Mi        22Mi       1.6Gi       1.8Gi
+Swap:          3.8Gi        20Ki       3.8Gi
+
+TOP 5 CPU CONSUMING PROCESSES:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root        2577  0.7  6.7 2020972 234760 ?      Sl   11:56   0:51 /snap/nextcloud/55273/bin/mysqld --defaults-file=/snap/nextcloud/55273/my.cnf --basedir=/snap/nextcloud/55273 --datadir=/var/snap/nextcloud/55273/mysql --plugin-dir=/snap/nextcloud/55273/lib64/plugin --user=root --lc-messages-dir=/snap/nextcloud/55273/share --log-error=../logs/mysql_errors.log --pid-file=/tmp/pids/mysql.pid --socket=/tmp/sockets/mysql.sock
+root        1756  0.5  0.2 130564  7996 ?        Sl   11:56   0:41 redis-server unixsocket:/tmp/sockets/redis.sock
+root        1179  0.2  1.9 2175668 69012 ?       Ssl  11:56   0:16 /usr/lib/snapd/snapd
+root        1321  0.1  1.8 1867028 65204 ?       Ssl  11:56   0:09 /usr/bin/containerd
+vedant     19747  0.0  0.2  20796  7424 ?        S    12:00   0:05 sshd-session: vedant@pts/0
+
+TOP 5 MEMORY CONSUMING PROCESSES:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root        2577  0.7  6.7 2020972 234760 ?      Sl   11:56   0:51 /snap/nextcloud/55273/bin/mysqld --defaults-file=/snap/nextcloud/55273/my.cnf --basedir=/snap/nextcloud/55273 --datadir=/var/snap/nextcloud/55273/mysql --plugin-dir=/snap/nextcloud/55273/lib64/plugin --user=root --lc-messages-dir=/snap/nextcloud/55273/share --log-error=../logs/mysql_errors.log --pid-file=/tmp/pids/mysql.pid --socket=/tmp/sockets/mysql.sock
+vedant      2848  0.0  5.0 1876108 176288 ?      Sl   11:56   0:00 xfwm4
+root        1363  0.0  4.0 938392 141840 tty7    Ssl+ 11:56   0:00 /usr/lib/xorg/Xorg -core :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+root       61794  0.0  4.0 905176 138940 tty8    Ssl+ 12:10   0:00 /usr/lib/xorg/Xorg -core :1 -seat seat0 -auth /var/run/lightdm/root/:1 -nolisten tcp vt8 -novtswitch
+lightdm    61855  0.0  3.7 1257880 128700 ?      Sl   12:10   0:02 /usr/sbin/lightdm-gtk-greeter
+
+PROCESS COUNT:
+194
+
+Monitoring report completed.

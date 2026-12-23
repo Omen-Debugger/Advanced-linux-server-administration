@@ -87,6 +87,32 @@ advanced-linux-server-administration/
 
 chmod, chown, chgrp, stat, getfacl, ls -l, umask, sudo -u
 
+## Module 3: Linux Process Monitoring and Management
+
+### Tasks Completed
+- Monitor processes using ps and ps aux
+- Identify process IDs (PID) and parent process IDs (PPID)
+- Monitor processes using top
+- Understand Linux process states
+- Start and terminate background processes
+- Manage foreground and background jobs using bg and fg
+- Suspend and resume processes using signals
+- Monitor CPU and memory utilization
+- Identify resource-intensive processes
+
+### Automation Script
+- `scripts/process-monitor.sh`
+
+### Generated Report
+- `docs/output/process-monitor-report.txt`
+
+### Commands Practised
+- ps, pgrep, pstree, top
+- free, uptime
+- kill, bg, fg, jobs
+- chmod, sleep
+- SIGTERM, SIGSTOP, SIGCONT
+
 ## Project Status
 
 In Progress
