@@ -1,0 +1,57 @@
+==================================
+       PERMISSION AUDIT
+==================================
+
+Auditing directory: docs/permissions-lab
+
+----------------------------------
+Name: file1.txt
+Permissions: -rw-r-----
+Numeric Mode: 640
+Owner: devuser01
+Group: developers
+Type: regular empty file
+----------------------------------
+Name: file2.txt
+Permissions: -rw-r--r--
+Numeric Mode: 644
+Owner: vedant
+Group: vedant
+Type: regular empty file
+----------------------------------
+Name: file3.txt
+Permissions: -rwxr-xr-x
+Numeric Mode: 755
+Owner: vedant
+Group: vedant
+Type: regular empty file
+----------------------------------
+Name: secure-dir
+Permissions: drwxr-x---
+Numeric Mode: 750
+Owner: vedant
+Group: vedant
+Type: directory
+----------------------------------
+Name: secure-file.txt
+Permissions: -rw-r-----
+Numeric Mode: 640
+Owner: vedant
+Group: vedant
+Type: regular empty file
+----------------------------------
+Name: umask-test-dir
+Permissions: drwxrwxr-x
+Numeric Mode: 775
+Owner: vedant
+Group: vedant
+Type: directory
+----------------------------------
+Name: umask-test.txt
+Permissions: -rw-rw-r--
+Numeric Mode: 664
+Owner: vedant
+Group: vedant
+Type: regular empty file
+
+Permission audit completed.

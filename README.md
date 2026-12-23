@@ -60,6 +60,33 @@ advanced-linux-server-administration/
 
 `whoami`, `id`, `groups`, `groupadd`, `adduser`, `usermod`, `getent`, `chmod`, `tee`.
 
+## Module 2: Linux File Permissions and Ownership
+
+### Tasks Completed
+
+- Practised Linux file permissions using chmod.
+- Changed file ownership using chown.
+- Changed group ownership using chgrp.
+- Inspected file metadata using stat.
+- Explored Access Control Lists using getfacl.
+- Tested file access using sudo -u.
+- Understood directory read, write and execute permissions.
+- Practised default permissions using umask.
+- Compared umask 0002 and 0027.
+- Created an automated permission audit script.
+
+### Script
+
+- [Permission Audit Script](scripts/permission-audit.sh)
+
+### Audit Report
+
+- [Permission Audit Report](docs/output/permission-audit.txt)
+
+### Commands Practised
+
+chmod, chown, chgrp, stat, getfacl, ls -l, umask, sudo -u
+
 ## Project Status
 
 In Progress
