@@ -1,0 +1,6 @@
+[Unit]
+Description=DevOps service management lab
+
+[Service]
+Type=exec
+ExecStart=/usr/bin/sleep 1800
