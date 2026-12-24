@@ -134,6 +134,19 @@ sudo journalctl -u devops-lab --no-pager -n 10
 sudo systemctl stop devops-lab
 systemctl is-active devops-lab
 ```
+## Module 5: Log Analysis and Management
+
+### Checks performed
+- Reviewed boot warnings, errors, and SSH service logs.
+- Checked journal disk usage and kernel logs for filesystem or I/O errors.
+- Verified the active system and user journals.
+
+### Results
+- Active system and user journals: PASS.
+- Four older `.journal~` files failed verification and were left untouched.
+
+### Evidence
+[Journal verification report](docs/output/journal-verification.txt)
 
 ## Project Status
 

@@ -1,0 +1,2 @@
+PASS: /var/log/journal/2ab2982e63be49e3be70adb06655fc23/system.journal
+PASS: /var/log/journal/2ab2982e63be49e3be70adb06655fc23/user-1000.journal
