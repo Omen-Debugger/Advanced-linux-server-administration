@@ -1,12 +1,21 @@
-# Advanced Linux Server Administration
-
-A hands-on Linux administration project focused on managing users, groups, file permissions, processes, services, logs and automated backups using Ubuntu Linux and Bash scripting.
+A hands-on Linux system administration project covering 10 practical modules, from user and group management to networking, security, and firewall administration.
 
 ## Project Overview
 
-This project demonstrates practical Linux system administration skills through real-world administrative tasks and automation scripts.
+This project demonstrates practical Linux administration skills through real-world tasks, Bash automation, systemd services, scheduled jobs, monitoring, backup management, and security auditing.
 
-The objective is to strengthen Linux administration knowledge and develop skills required for DevOps engineering.
+The project was completed on an Ubuntu Linux server and documents practical experience with Linux command-line tools, system administration, troubleshooting, and automation.
+
+## Project Highlights
+
+- Managed Linux users, groups, permissions, and ownership.
+- Monitored processes, system services, logs, and storage.
+- Automated backups using Bash and systemd timers.
+- Scheduled recurring tasks using Cron.
+- Built network and disk monitoring scripts.
+- Configured UFW firewall rules and Nextcloud HTTPS.
+- Installed and verified Fail2ban SSH protection.
+- Documented system and user security audits.
 
 ## Technologies Used
 
@@ -16,17 +25,31 @@ The objective is to strengthen Linux administration knowledge and develop skills
 - systemd
 - Cron
 - Git and GitHub
+- UFW
+- Fail2ban
+- Nextcloud Snap
 
 ## Project Structure
 
 ```text
 advanced-linux-server-administration/
 ├── README.md
+├── .gitignore
 ├── scripts/
-├── docs/
-│   └── output/
-└── screenshots/
-
+│   ├── backup.sh
+│   ├── cron/
+│   │   └── cron-test.sh
+│   ├── disk-usage-monitor.sh
+│   ├── network-monitor.sh
+│   ├── permission-audit.sh
+│   ├── process-monitor.sh
+│   └── user-group-info.sh
+├── systemd/
+│   └── devops-lab.service
+└── docs/
+    ├── output/
+    └── permissions-lab/
+```
 
 ## Modules
 
@@ -37,6 +60,9 @@ advanced-linux-server-administration/
 5. Log Analysis and Management
 6. Automated Backup Management
 7. Cron Job Scheduling
+8. Disk and Storage Management
+9. Network Administration
+10. Linux Security and Firewall Management
 
 ## Module 1: Linux User and Group Management
 
@@ -161,6 +187,7 @@ systemctl is-active devops-lab
 
 ```bash
 ./scripts/backup.sh
+```
 
 ### Systemd Automation
 - Created a user-level systemd oneshot service.
