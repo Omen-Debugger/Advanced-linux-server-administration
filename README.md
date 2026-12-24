@@ -56,7 +56,7 @@ advanced-linux-server-administration/
 - Script: `scripts/user-group-info.sh`
 - Report: `docs/output/user-group-report.txt`
 
-### Commands Practised
+### Commands Practiced
 
 `whoami`, `id`, `groups`, `groupadd`, `adduser`, `usermod`, `getent`, `chmod`, `tee`.
 
@@ -83,7 +83,7 @@ advanced-linux-server-administration/
 
 - [Permission Audit Report](docs/output/permission-audit.txt)
 
-### Commands Practised
+### Commands Practiced
 
 chmod, chown, chgrp, stat, getfacl, ls -l, umask, sudo -u
 
@@ -106,12 +106,34 @@ chmod, chown, chgrp, stat, getfacl, ls -l, umask, sudo -u
 ### Generated Report
 - `docs/output/process-monitor-report.txt`
 
-### Commands Practised
+### Commands Practiced
 - ps, pgrep, pstree, top
 - free, uptime
 - kill, bg, fg, jobs
 - chmod, sleep
 - SIGTERM, SIGSTOP, SIGCONT
+
+## Linux Service Management
+
+Created a custom systemd unit, `devops-lab.service`, to practice
+starting, stopping, restarting, and inspecting services.
+
+- Unit file: `systemd/devops-lab.service`
+- Verified that restarting changed the process PID.
+- Confirmed stop and start events in the journal.
+- Stopped the lab service after testing.
+
+### Commands used
+
+```bash
+sudo systemctl daemon-reload
+sudo systemctl start devops-lab
+systemctl status devops-lab --no-pager
+sudo systemctl restart devops-lab
+sudo journalctl -u devops-lab --no-pager -n 10
+sudo systemctl stop devops-lab
+systemctl is-active devops-lab
+```
 
 ## Project Status
 
