@@ -172,7 +172,26 @@ systemctl is-active devops-lab
 - Verified timer scheduling using `systemctl list-timers`.
 - Reviewed execution logs using `journalctl`.
 
+## Module 7: Cron Job Scheduling
 
+### Tasks Completed
+- Verified Cron installation and service status.
+- Created `scripts/cron/cron-test.sh` to record execution timestamps.
+- Configured a user crontab to execute the script every minute for testing.
+- Verified automatic execution through timestamp logs.
+- Updated the schedule to run daily at 02:00 UTC (07:30 AM IST).
+- Saved Cron configuration and execution evidence.
+
+### Execution Evidence
+- `docs/output/cron-test.log`
+- `docs/output/cron-scheduling-report.txt`
+
+### Cron Configuration
+
+```cron
+0 2 * * * /home/vedant/devops-project/advanced-linux-server-administration/scripts/cron/cron-test.sh
+
+```
 ## Project Status
 
 In Progress
