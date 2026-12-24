@@ -1,0 +1,66 @@
+LINUX USER SECURITY AUDIT
+=========================
+
+Audit Date: 24 December 2026
+System: vedantdevops
+Project: Advanced Linux Server Administration
+
+1. ALICE
+--------
+Password Status: Locked
+UID: 1001
+Groups: alice, users, developers
+Sudo Access: None
+Running Processes: None
+Cron Jobs: None found
+Home Directory: Default configuration files only
+Additional File:
+  /home/vedant/workdir/report.txt
+  Owner: alice
+  Group: developers
+
+2. BOB
+-------
+Password Status: Locked
+UID: 1002
+Groups: bob, users
+Sudo Access: None
+Running Processes: None
+Cron Jobs: None found
+Home Directory: Default configuration files only
+Additional Files: None found
+
+3. DEVUSER01
+------------
+Password Status: Active
+UID: 1004
+Groups: devuser01, users, developers
+Sudo Access: None
+Running Processes: None
+Cron Jobs: None found
+Home Directory: Default configuration files only
+Additional File:
+  docs/permissions-lab/file1.txt
+  Owner: devuser01
+  Group: developers
+
+4. DEVELOPERS GROUP
+-------------------
+GID: 1003
+Members: alice, devuser01
+
+Files owned by developers:
+  /home/vedant/workdir/report.txt
+  docs/permissions-lab/file1.txt
+
+5. SECURITY DECISIONS
+---------------------
+- Alice and Bob accounts are password-locked.
+- No unauthorized sudo privileges were identified.
+- No running processes were found for these accounts.
+- No user-specific cron jobs were found for Alice, Bob, and devuser01.
+- Preserve all ownership demonstration files.
+- Preserve the developers group.
+- Do not delete test accounts without reviewing project dependencies.
+
+AUDIT STATUS: REVIEW COMPLETED
