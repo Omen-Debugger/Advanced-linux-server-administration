@@ -113,7 +113,7 @@ chmod, chown, chgrp, stat, getfacl, ls -l, umask, sudo -u
 - chmod, sleep
 - SIGTERM, SIGSTOP, SIGCONT
 
-## Linux Service Management
+## Module 4: Linux Service Management
 
 Created a custom systemd unit, `devops-lab.service`, to practice
 starting, stopping, restarting, and inspecting services.
@@ -148,18 +148,30 @@ systemctl is-active devops-lab
 ### Evidence
 [Journal verification report](docs/output/journal-verification.txt)
 
+
 ## Module 6: Automated Backup Management
 
+### Tasks Completed
 - Created `scripts/backup.sh` to archive the README, scripts, and documentation.
 - Excluded Git metadata and generated backups from the archive.
 - Verified archive contents using `tar -tzf`.
 - Restored `README.md` to a temporary directory and confirmed an exact match using `diff -s`.
 - Ignored the `backups/` directory in Git.
 
-Run the backup:
+### Run the Backup
 
 ```bash
 ./scripts/backup.sh
+```
+
+### Systemd Automation
+- Created a user-level systemd oneshot service.
+- Created a systemd timer scheduled daily at 02:00 UTC.
+- Enabled persistent execution for missed schedules.
+- Tested the service manually and confirmed `status=0/SUCCESS`.
+- Verified timer scheduling using `systemctl list-timers`.
+- Reviewed execution logs using `journalctl`.
+
 
 ## Project Status
 
