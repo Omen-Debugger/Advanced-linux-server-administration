@@ -148,6 +148,19 @@ systemctl is-active devops-lab
 ### Evidence
 [Journal verification report](docs/output/journal-verification.txt)
 
+## Module 6: Automated Backup Management
+
+- Created `scripts/backup.sh` to archive the README, scripts, and documentation.
+- Excluded Git metadata and generated backups from the archive.
+- Verified archive contents using `tar -tzf`.
+- Restored `README.md` to a temporary directory and confirmed an exact match using `diff -s`.
+- Ignored the `backups/` directory in Git.
+
+Run the backup:
+
+```bash
+./scripts/backup.sh
+
 ## Project Status
 
 In Progress
