@@ -214,7 +214,7 @@ systemctl is-active devops-lab
 
 ## Project Status
 
-In Progress
+Completed
 
 ## Author
 
@@ -244,3 +244,36 @@ Vedant
 ```bash
 ./scripts/network-monitor.sh
 ```
+
+## Module 10: Linux Security and Firewall Management
+
+### Tasks Completed
+- Audited Alice, Bob, and devuser01 accounts.
+- Verified password lock and account status.
+- Inspected UID and supplementary group membership.
+- Checked sudo privileges.
+- Inspected running processes.
+- Audited user-specific Cron jobs.
+- Reviewed home directory contents.
+- Verified file ownership and group ownership.
+- Reviewed developers group membership.
+- Documented security decisions and recommendations.
+
+### Security Audit Report
+- `docs/output/user-security-audit.txt`
+
+
+### Additional Security Tasks
+- Inspected UFW firewall defaults and active rules.
+- Restricted Nextcloud HTTP and HTTPS access to the LAN subnet.
+- Generated and activated a self-signed HTTPS certificate.
+- Verified Apache listeners on ports 80 and 443.
+- Tested HTTPS connectivity and received HTTP 200 OK.
+- Installed and verified the Fail2ban service.
+- Verified the active SSH protection jail.
+- Reviewed Fail2ban retry, monitoring, and ban durations.
+- Audited effective SSH authentication settings.
+- Preserved existing SSH access during security hardening.
+
+### System Security Audit Report
+- `docs/output/system-security-audit.txt`

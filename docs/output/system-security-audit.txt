@@ -1,0 +1,76 @@
+LINUX SYSTEM SECURITY AUDIT
+===========================
+
+Audit Date: 24 December 2026
+System: vedantdevops
+Project: Advanced Linux Server Administration
+Module: 10 - Linux Security and Firewall Management
+
+1. UFW FIREWALL
+---------------
+Status: Active
+Logging: Low
+Default Incoming: Deny
+Default Outgoing: Allow
+Default Routed: Deny
+
+Firewall Rules:
+- SSH (22/tcp): Allowed from Anywhere.
+- HTTP (80/tcp): Allowed from 192.168.64.0/24.
+- HTTPS (443/tcp): Allowed from 192.168.64.0/24.
+- SSH IPv6: Allowed from Anywhere.
+
+2. NEXTCLOUD HTTPS
+------------------
+Application: Nextcloud Snap
+HTTP Port: 80
+HTTPS Port: 443
+Certificate Type: Self-signed
+
+Verification:
+- Apache listening on port 80.
+- Apache listening on port 443.
+- HTTPS request returned HTTP 200 OK.
+- Self-signed certificate requires explicit trust by clients.
+- curl -k was used for testing; certificate validation was bypassed.
+
+3. FAIL2BAN SSH PROTECTION
+--------------------------
+Service: fail2ban
+Service Status: Active (running)
+Enabled at Startup: Yes
+SSH Jail: sshd
+Log Source: systemd journal
+
+Configuration:
+- Maximum retries: 5
+- Find time: 600 seconds
+- Ban time: 600 seconds
+- Currently banned IPs at audit: 0
+
+4. SSH AUTHENTICATION
+---------------------
+PermitRootLogin: prohibit-password
+PubkeyAuthentication: yes
+PasswordAuthentication: yes
+MaxAuthTries: 6
+
+Security Notes:
+- Root password-based SSH login is prohibited.
+- Public-key authentication is enabled.
+- Password authentication remains enabled.
+- Key-only authentication must be explicitly confirmed
+  before disabling password authentication.
+- Existing SSH access was preserved during the audit.
+
+5. SECURITY RECOMMENDATIONS
+---------------------------
+- Keep UFW enabled and review firewall rules periodically.
+- Restrict SSH access to trusted source addresses where practical.
+- Consider disabling password authentication only after
+  confirming key-based login in a separate SSH session.
+- Use a trusted certificate for production Nextcloud access.
+- Monitor Fail2ban status and authentication logs.
+- Keep Ubuntu and installed packages updated.
+
+AUDIT STATUS: REVIEW COMPLETED
