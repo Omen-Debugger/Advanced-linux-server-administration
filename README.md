@@ -239,15 +239,7 @@ systemctl is-active devops-lab
 - `docs/output/disk-storage-report.txt`
 - `scripts/disk-usage-monitor.sh`
 
-## Project Status
 
-Completed
-
-## Author
-
-Vedant
-
-**Focus:** Linux | Bash Scripting | DevOps Engineering
 
 ## Module 9: Network Administration
 
@@ -266,15 +258,19 @@ Vedant
 - Automated gateway, internet, DNS and HTTP availability checks.
 - Successfully verified all four monitoring checks.
 
-### Run the Network Monitor
-
+### Execution
 ```bash
 ./scripts/network-monitor.sh
 ```
 
+
+### Execution Evidence
+- `scripts/network-monitor.sh`
+- `docs/output/network-monitor-report.txt`
+
 ## Module 10: Linux Security and Firewall Management
 
-### Tasks Completed
+### User and Group Security Audit
 - Audited Alice, Bob, and devuser01 accounts.
 - Verified password lock and account status.
 - Inspected UID and supplementary group membership.
@@ -286,11 +282,7 @@ Vedant
 - Reviewed developers group membership.
 - Documented security decisions and recommendations.
 
-### Security Audit Report
-- `docs/output/user-security-audit.txt`
-
-
-### Additional Security Tasks
+### Firewall and Service Security
 - Inspected UFW firewall defaults and active rules.
 - Restricted Nextcloud HTTP and HTTPS access to the LAN subnet.
 - Generated and activated a self-signed HTTPS certificate.
@@ -302,5 +294,16 @@ Vedant
 - Audited effective SSH authentication settings.
 - Preserved existing SSH access during security hardening.
 
-### System Security Audit Report
+### Security Audit Reports
+- `docs/output/user-security-audit.txt`
 - `docs/output/system-security-audit.txt`
+
+## Project Status
+
+Completed
+
+## Author
+
+Vedant
+
+**Focus:** Linux | Bash Scripting | DevOps Engineering
