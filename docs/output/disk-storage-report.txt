@@ -1,0 +1,59 @@
+ADVANCED LINUX SERVER ADMINISTRATION
+MODULE 8: DISK AND STORAGE MANAGEMENT
+
+1. DISK INFORMATION
+Virtual Disk: /dev/vda
+Total Disk Size: 46.57 GiB
+
+2. PARTITION INFORMATION
+/dev/vda1 - 1 GB - EFI System Partition
+/dev/vda2 - 2 GB - Boot Partition
+/dev/vda3 - 43.5 GB - LVM Physical Volume
+
+3. LVM INFORMATION
+Volume Group: ubuntu-vg
+Logical Volume: ubuntu-lv
+Volume Group Free Space: Approximately 21.76 GB
+
+4. FILESYSTEM USAGE
+Root Filesystem: /
+Filesystem Type: ext4
+Total Size: 22 GB
+Used: 15 GB
+Available: 5.9 GB
+Usage: 71%
+
+5. DIRECTORY STORAGE ANALYSIS
+/var  - 5.3 GB
+/usr  - 4.7 GB
+/opt  - 450 MB
+/home - 182 MB
+
+6. SNAP STORAGE ANALYSIS
+/var/lib/snapd/cache - 2.9 GB
+
+Large Snap package images were identified.
+No manual deletion was performed.
+
+7. MEMORY AND SWAP
+Total RAM: 3.3 GiB
+Available RAM: 1.8 GiB
+Total Swap: 3.8 GiB
+Used Swap: 94 MiB
+
+8. DISK MONITORING
+Script: scripts/disk-usage-monitor.sh
+Warning Threshold: 80%
+
+Both safe and warning conditions were tested successfully.
+
+9. CONCLUSION
+Disk partitions, LVM configuration, filesystem usage,
+inode usage, large files, and swap configuration
+were inspected.
+
+A reusable Bash disk monitoring script was created
+and tested successfully.
+
+No disk partitions or filesystems were modified.
+No system files were manually deleted.

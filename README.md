@@ -27,7 +27,6 @@ advanced-linux-server-administration/
 │   └── output/
 └── screenshots/
 
-```
 
 ## Modules
 
@@ -162,7 +161,6 @@ systemctl is-active devops-lab
 
 ```bash
 ./scripts/backup.sh
-```
 
 ### Systemd Automation
 - Created a user-level systemd oneshot service.
@@ -192,6 +190,28 @@ systemctl is-active devops-lab
 0 2 * * * /home/vedant/devops-project/advanced-linux-server-administration/scripts/cron/cron-test.sh
 
 ```
+## Module 8: Disk and Storage Management
+
+### Tasks Completed
+- Inspected disk devices, partitions, filesystems, and mount points using `lsblk`, `fdisk`, `findmnt`, and `df`.
+- Analyzed LVM physical volumes, volume groups, and logical volumes using `pvs`, `vgs`, and `lvs`.
+- Investigated directory storage usage with `du`.
+- Identified large files and analyzed Snap package storage.
+- Inspected inode, RAM, and swap usage.
+- Created `scripts/disk-usage-monitor.sh` to monitor root filesystem usage.
+- Tested both normal and warning conditions using an 80% threshold.
+- Avoided modifying partitions or manually deleting system files.
+
+### Execution
+```bash
+./scripts/disk-usage-monitor.sh
+```
+
+
+### Evidence
+- `docs/output/disk-storage-report.txt`
+- `scripts/disk-usage-monitor.sh`
+
 ## Project Status
 
 In Progress
