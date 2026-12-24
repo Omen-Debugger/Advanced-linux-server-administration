@@ -221,3 +221,26 @@ In Progress
 Vedant
 
 **Focus:** Linux | Bash Scripting | DevOps Engineering
+
+## Module 9: Network Administration
+
+### Tasks Completed
+- Inspected network interfaces and IP addresses using `ip`.
+- Analyzed routing tables and identified the default gateway.
+- Tested gateway and internet connectivity using `ping`.
+- Verified DNS resolution using `getent` and `resolvectl`.
+- Inspected DNS resolver configuration.
+- Identified listening TCP and UDP ports using `ss`.
+- Investigated Apache and Nextcloud Snap services.
+- Tested HTTP connectivity using `curl`.
+- Inspected the network neighbour table using `ip neigh`.
+- Analyzed network interface statistics using `ip -s link`.
+- Created a Bash network monitoring script.
+- Automated gateway, internet, DNS and HTTP availability checks.
+- Successfully verified all four monitoring checks.
+
+### Run the Network Monitor
+
+```bash
+./scripts/network-monitor.sh
+```

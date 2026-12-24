@@ -1,0 +1,16 @@
+====================================
+       NETWORK MONITOR REPORT
+====================================
+Interface: enp0s1
+Gateway: 192.168.64.1
+
+[PASS] Gateway connectivity
+[PASS] Internet connectivity (8.8.8.8)
+[PASS] DNS resolution (google.com)
+[PASS] Local HTTP server (localhost)
+
+====================================
+PASS: 4
+FAIL: 0
+OVERALL STATUS: HEALTHY
+====================================
